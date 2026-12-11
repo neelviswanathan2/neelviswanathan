@@ -1,10 +1,9 @@
-Neel Viswanathan - Research Portfolio
+# Neel Viswanathan — research portfolio
 
-Upload the entire contents of this ZIP to the root of your GitHub Pages repository. Keep style.css and the assets folder alongside index.html and the eight research project pages.
+Upload **all files and the assets folder** together to the root of your GitHub Pages repository. Do not upload only index.html: the eight project detail pages, style.css, and images must also be present for the site to work.
 
-Each project page now contains research overview, contributions, methods, interpretation, and public links where verified. Claims are limited to documented or user-confirmed responsibilities. Verify publication dates, conference details, and public sharing permissions before publishing.
+Local preview: open index.html in a browser.
 
+Conference dates use the official 2027 conference calendars; confirm the precise session date and wording before publishing.
 
-Embedded PDF reports are in reports/. Upload the entire reports folder alongside the HTML pages.
-The two adventure-travel PDF uploads were identical; one copy is included.
-The report authorship is documented on the final page of each embedded report.
+All project descriptions should be reviewed for institutional permissions and personal accuracy.
