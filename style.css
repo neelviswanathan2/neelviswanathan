@@ -25,21 +25,3 @@
 .report-embed { display:block; width:100%; height:680px; border:1px solid #d8e0e3; border-radius:8px; background:#f6f8f9; margin:18px 0 12px; }
 .report-link { margin-bottom:28px; }
 @media(max-width:650px){ .report-embed{height:480px;} }
-
-/* Subtle hero panel and compact education list */
-.hero{max-width:none;margin:28px 0 0;padding:54px 56px 52px;background:#eef3f4;border:1px solid #dbe6e8;border-radius:6px}
-.hero .lead{max-width:760px}
-.education-row{display:grid;grid-template-columns:150px 1fr;gap:25px;padding:19px 0;border-top:1px solid #e5eaeb}
-.education-year{font-size:13px;color:var(--muted);padding-top:2px}
-.education-row h3{margin:0 0 3px}.education-row p{margin:0;color:#53636b;font-size:14px}
-@media(max-width:700px){.hero{margin-top:18px;padding:35px 25px}.education-row{grid-template-columns:1fr;gap:3px}}
-
-/* Restrained institutional marks in the education section */
-.education-logo{display:block;max-width:180px;width:100%;height:auto;object-fit:contain;margin:0 0 10px}
-.education-wordmark{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;color:#990000;margin:0 0 9px}
-@media(max-width:700px){.education-logo{max-width:155px}}
-
-/* Indiana University logo in Education and Teaching Assistant experience */
-.iu-logo{display:block;width:210px;max-width:100%;height:auto;object-fit:contain;object-position:left center;margin:0 0 12px}
-.experience-logo{width:170px;max-width:100%;margin-bottom:10px}
-@media(max-width:700px){.iu-logo{width:185px}.experience-logo{width:155px}}
