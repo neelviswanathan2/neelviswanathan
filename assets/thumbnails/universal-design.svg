@@ -1,25 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Housing accessibility">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#102838"/>
-      <stop offset="1" stop-color="#0b1c28"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="36%" r="42%">
-      <stop offset="0" stop-color="#1f6f84" stop-opacity=".32"/>
-      <stop offset="1" stop-color="#0b1c28" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#1c3d50" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="960" height="540" fill="url(#bg)"/>
-  <rect width="960" height="540" fill="url(#grid)" opacity=".45"/>
-  <rect width="960" height="540" fill="url(#glow)"/>
-  <rect x="0" y="0" width="8" height="540" fill="#4ec4d4"/>
-  <g fill="none" stroke="#4ec4d4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(480 168)">
-    <path d="M-78 8 L0 -62 L78 8"/>
-    <path d="M-58 8 V62 H58 V8"/>
-    <path d="M-16 62 V28 H16 V62"/>
+  <rect width="960" height="540" fill="#f4f1ea"/>
+  <rect x="48" y="48" width="864" height="444" fill="none" stroke="#cfc6b6" stroke-width="1"/>
+  <g stroke="#d8d1c4" stroke-width="1">
+    <path d="M80 120 H430"/>
+    <path d="M80 168 H430"/>
+    <path d="M80 216 H430"/>
+    <path d="M80 264 H430"/>
+    <path d="M80 312 H430"/>
+    <path d="M80 360 H430"/>
+    <path d="M80 408 H430"/>
+    <path d="M128 88 V430"/>
+    <path d="M176 88 V430"/>
+    <path d="M224 88 V430"/>
+    <path d="M272 88 V430"/>
+    <path d="M320 88 V430"/>
+    <path d="M368 88 V430"/>
+    <path d="M416 88 V430"/>
   </g>
-  <text x="480" y="368" text-anchor="middle" fill="#e2b15a" font-family="Liberation Serif, Georgia, serif" font-size="52" font-weight="700">Housing accessibility</text>
+  <g fill="none" stroke="#1c1917" stroke-width="2.4">
+    <rect x="128" y="120" width="240" height="264"/>
+    <path d="M128 384 H368"/>
+    <rect x="200" y="248" width="96" height="136"/>
+    <path d="M200 248 H296"/>
+    <circle cx="280" cy="318" r="4" fill="#1c1917" stroke="none"/>
+    <path d="M176 384 V420 H320 V384"/>
+    <path d="M152 420 H344"/>
+  </g>
+  <path d="M200 384 A48 48 0 0 1 248 336" fill="none" stroke="#8f3d2c" stroke-width="2"/>
+  <text x="500" y="230" fill="#1c1917" font-family="Georgia, 'Times New Roman', serif" font-size="40">Housing</text>
+  <text x="500" y="278" fill="#1c1917" font-family="Georgia, 'Times New Roman', serif" font-size="40">accessibility</text>
+  <text x="500" y="328" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="20">Experiences, preferences,</text>
+  <text x="500" y="356" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="20">and intentions kept distinct</text>
 </svg>

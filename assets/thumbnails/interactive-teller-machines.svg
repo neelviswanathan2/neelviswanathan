@@ -1,27 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Consumer banking technology">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#102838"/>
-      <stop offset="1" stop-color="#0b1c28"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="36%" r="42%">
-      <stop offset="0" stop-color="#1f6f84" stop-opacity=".32"/>
-      <stop offset="1" stop-color="#0b1c28" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#1c3d50" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="960" height="540" fill="url(#bg)"/>
-  <rect width="960" height="540" fill="url(#grid)" opacity=".45"/>
-  <rect width="960" height="540" fill="url(#glow)"/>
-  <rect x="0" y="0" width="8" height="540" fill="#4ec4d4"/>
-  <g fill="none" stroke="#4ec4d4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(480 168)">
-    <rect x="-78" y="-62" width="156" height="108" rx="10"/>
-    <path d="M-28 46 V62"/>
-    <path d="M28 46 V62"/>
-    <path d="M-48 62 H48"/>
-    <path d="M-42 -8 H42"/>
+  <rect width="960" height="540" fill="#f7f5f0"/>
+  <rect x="48" y="48" width="864" height="444" fill="none" stroke="#d8d1c4" stroke-width="1"/>
+  <text x="80" y="96" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="18">AARP Research, 2026</text>
+  <g fill="none" stroke="#1c1917" stroke-width="2.4">
+    <rect x="118" y="168" width="196" height="148"/>
+    <rect x="146" y="196" width="140" height="72"/>
+    <path d="M176 348 H256"/>
+    <path d="M216 316 V348"/>
   </g>
-  <text x="480" y="368" text-anchor="middle" fill="#e2b15a" font-family="Liberation Serif, Georgia, serif" font-size="48" font-weight="700">Consumer banking technology</text>
+  <text x="380" y="250" fill="#1c1917" font-family="Georgia, 'Times New Roman', serif" font-size="40">Consumer banking</text>
+  <text x="380" y="300" fill="#1c1917" font-family="Georgia, 'Times New Roman', serif" font-size="40">technology</text>
+  <text x="380" y="348" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="20">Familiarity, use, attitudes, and barriers</text>
 </svg>
