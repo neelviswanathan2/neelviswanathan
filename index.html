@@ -5,7 +5,17 @@
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <meta content="Neel Viswanathan — Consumer Insights Researcher at AARP with 3+ years of survey, public opinion, and policy research experience." name="description"/>
 <title>Neel Viswanathan | Research &amp; Public Opinion</title>
-<link href="style.css" rel="stylesheet"/>
+<link href="style.css?v=3" rel="stylesheet"/>
+<style>
+.hero-main{display:grid;grid-template-columns:minmax(0,1fr) 176px;gap:28px 36px;align-items:center}
+.hero-portrait{margin:0;justify-self:end;width:176px;max-width:176px}
+.hero-portrait img{display:block;width:176px;height:176px;max-width:176px;max-height:176px;object-fit:cover;object-position:center top;border-radius:50%}
+@media(max-width:767px){
+  .hero-main{grid-template-columns:1fr;gap:18px;align-items:start}
+  .hero-portrait{order:-1;justify-self:start;width:140px;max-width:140px}
+  .hero-portrait img{width:140px;height:140px;max-width:140px;max-height:140px}
+}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -31,7 +41,7 @@
       <p class="lead">With <strong>3+ years of experience</strong>, I am a Consumer Insights Researcher at AARP and former Research/Media Associate at the Marist Poll, and an MPP candidate at Indiana University’s O’Neill School. I lead analysis and writing on national published studies and conduct secondary SPSS and R analysis across 40+ survey projects. I produce 50 state fact sheets and a monthly polling digest, and translate complex quantitative findings into public-facing reports and media briefings.</p>
     </div>
     <figure class="hero-portrait">
-      <img src="assets/neel-headshot.png" alt="Neel Viswanathan" width="400" height="400"/>
+      <img src="assets/neel-headshot.png" alt="Neel Viswanathan" width="176" height="176"/>
     </figure>
   </div>
   <div class="hero-stats" aria-label="Research impact highlights">

@@ -40,18 +40,27 @@ nav a:hover{color:#ffffff;text-decoration:none}
 .hero{padding:72px 0 64px}
 .hero-main{
   display:grid;
-  grid-template-columns:minmax(0,1fr) 220px;
-  gap:28px 40px;
-  align-items:start;
+  grid-template-columns:minmax(0,1fr) 176px;
+  gap:28px 36px;
+  align-items:center;
 }
 .hero-copy{min-width:0}
-.hero-portrait{margin:10px 0 0;justify-self:end}
+.hero-portrait{
+  margin:0;
+  justify-self:end;
+  width:176px;
+  max-width:176px;
+  flex:0 0 176px;
+}
 .hero-portrait img{
   display:block;
-  width:196px;
-  height:196px;
+  width:176px;
+  height:176px;
+  max-width:176px;
+  max-height:176px;
+  aspect-ratio:1 / 1;
   object-fit:cover;
-  object-position:center 18%;
+  object-position:center top;
   border-radius:50%;
   border:3px solid #fff;
   background:#e7eef1;
@@ -163,6 +172,11 @@ footer .container{display:flex;justify-content:space-between;gap:20px;flex-wrap:
 @media(max-width:900px){
   .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+@media(max-width:767px){
+  .hero-main{grid-template-columns:1fr;gap:18px;align-items:start}
+  .hero-portrait{order:-1;justify-self:start;margin:0;width:140px;max-width:140px;flex-basis:140px}
+  .hero-portrait img{width:140px;height:140px;max-width:140px;max-height:140px}
+}
 @media(max-width:700px){
   .container{padding:0 22px}
   .nav{align-items:flex-start;flex-direction:column;padding-top:18px;padding-bottom:16px;gap:12px}
@@ -170,7 +184,7 @@ footer .container{display:flex;justify-content:space-between;gap:20px;flex-wrap:
   .hero{padding:36px 0 36px}
   .hero-main{grid-template-columns:1fr;gap:18px}
   .hero-portrait{order:-1;justify-self:start;margin:0}
-  .hero-portrait img{width:132px;height:132px}
+  .hero-portrait img{width:140px;height:140px;max-width:140px;max-height:140px}
   .section{padding:44px 0 52px}
   .experience{grid-template-columns:1fr;gap:4px}
   .projects,.episodes,.skill-grid{grid-template-columns:1fr}
