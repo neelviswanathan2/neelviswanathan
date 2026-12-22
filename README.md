@@ -11,7 +11,7 @@ The site presents published AARP and Marist Poll research, secondary SPSS analys
 - `index.html` — homepage with hero bio, impact highlights, clickable project cards, experience, and contact
 - Project pages for published studies, AARP support projects, academic research, and Poll Hub
 - `reports/` — embedded PDFs for published AARP reports and academic papers
-- `assets/` — logos used on the site
+- `assets/` — logos and professional headshot used on the site
 - `assets/thumbnails/` — optimized report-cover and editorial card thumbnails used on the homepage
 - `style.css` — shared visual design
 
