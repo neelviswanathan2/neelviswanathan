@@ -1,26 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="43 congressional districts analyzed">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#102838"/>
-      <stop offset="1" stop-color="#0b1c28"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="36%" r="42%">
-      <stop offset="0" stop-color="#1f6f84" stop-opacity=".32"/>
-      <stop offset="1" stop-color="#0b1c28" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#1c3d50" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="960" height="540" fill="url(#bg)"/>
-  <rect width="960" height="540" fill="url(#grid)" opacity=".45"/>
-  <rect width="960" height="540" fill="url(#glow)"/>
-  <rect x="0" y="0" width="8" height="540" fill="#4ec4d4"/>
-  <g fill="none" stroke="#4ec4d4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(480 168)">
-    <rect x="-70" y="-6" width="140" height="76" rx="8"/>
-    <path d="M-28 -6 V-22 H28 V-6"/>
-    <rect x="-16" y="-52" width="32" height="30" rx="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Nine battleground states and 43 congressional districts">
+  <rect width="960" height="540" fill="#f7f5f0"/>
+  <rect x="48" y="48" width="864" height="444" fill="none" stroke="#d8d1c4" stroke-width="1"/>
+  <text x="80" y="96" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="18">AARP Research, 2026</text>
+  <g fill="none" stroke="#1c1917" stroke-width="2.4">
+    <rect x="118" y="168" width="168" height="196"/>
+    <path d="M118 214 H286"/>
+    <path d="M154 168 V148 H250 V168"/>
+    <rect x="176" y="248" width="52" height="36"/>
   </g>
-  <text x="480" y="348" text-anchor="middle" fill="#e2b15a" font-family="Liberation Serif, Georgia, serif" font-size="96" font-weight="700">43</text>
-  <text x="480" y="404" text-anchor="middle" fill="#d7e6ec" font-family="Liberation Sans, Arial, sans-serif" font-size="26">congressional districts analyzed</text>
+  <text x="430" y="250" fill="#1c1917" font-family="Georgia, 'Times New Roman', serif" font-size="108" font-weight="500">9</text>
+  <text x="434" y="300" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="24">battleground states</text>
+  <text x="434" y="348" fill="#8f3d2c" font-family="Georgia, 'Times New Roman', serif" font-size="22">43 congressional districts</text>
 </svg>

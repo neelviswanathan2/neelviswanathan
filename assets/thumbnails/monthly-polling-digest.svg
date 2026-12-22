@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Monthly Polling Digest">
+  <rect width="960" height="540" fill="#f7f5f0"/>
+  <rect x="48" y="48" width="864" height="444" fill="none" stroke="#d8d1c4" stroke-width="1"/>
+  <text x="80" y="96" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="18">AARP Research</text>
+  <g fill="none" stroke="#1c1917" stroke-width="2.2">
+    <rect x="118" y="156" width="196" height="228"/>
+    <path d="M118 204 H314"/>
+    <path d="M150 156 V136"/>
+    <path d="M282 156 V136"/>
+    <path d="M150 248 H282"/>
+    <path d="M150 280 H282"/>
+    <path d="M150 312 H246"/>
+  </g>
+  <text x="380" y="250" fill="#1c1917" font-family="Georgia, 'Times New Roman', serif" font-size="40">Monthly Polling</text>
+  <text x="380" y="300" fill="#1c1917" font-family="Georgia, 'Times New Roman', serif" font-size="40">Digest</text>
+  <text x="380" y="348" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="20">National polling trends for AARP priorities</text>
+</svg>

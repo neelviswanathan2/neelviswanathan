@@ -1,29 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="95 percent view Social Security as important">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#102838"/>
-      <stop offset="1" stop-color="#0b1c28"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="36%" r="42%">
-      <stop offset="0" stop-color="#1f6f84" stop-opacity=".32"/>
-      <stop offset="1" stop-color="#0b1c28" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#1c3d50" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="960" height="540" fill="url(#bg)"/>
-  <rect width="960" height="540" fill="url(#grid)" opacity=".45"/>
-  <rect width="960" height="540" fill="url(#glow)"/>
-  <rect x="0" y="0" width="8" height="540" fill="#4ec4d4"/>
-  <g fill="none" stroke="#4ec4d4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(480 168)">
-    <path d="M-38 -60 H38"/>
-    <path d="M-28 -60 V-44 H28 V-60"/>
-    <path d="M-16 -44 V40"/>
-    <path d="M16 -44 V40"/>
-    <path d="M-28 40 H28"/>
-    <path d="M-38 56 H38"/>
+  <rect width="960" height="540" fill="#f7f5f0"/>
+  <rect x="48" y="48" width="864" height="444" fill="none" stroke="#d8d1c4" stroke-width="1"/>
+  <text x="80" y="96" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="18">AARP Research, 2026</text>
+  <g fill="none" stroke="#1c1917" stroke-width="2.2" stroke-linecap="square">
+    <path d="M148 412 H392"/>
+    <path d="M164 412 V248"/>
+    <path d="M376 412 V248"/>
+    <path d="M140 248 H400"/>
+    <path d="M176 248 V230 H364 V248"/>
+    <path d="M196 230 V214 H344 V230"/>
+    <path d="M216 214 H324"/>
+    <path d="M228 412 V286"/>
+    <path d="M270 412 V286"/>
+    <path d="M312 412 V286"/>
+    <path d="M156 428 H384"/>
   </g>
-  <text x="480" y="348" text-anchor="middle" fill="#e2b15a" font-family="Liberation Serif, Georgia, serif" font-size="96" font-weight="700">95%</text>
-  <text x="480" y="404" text-anchor="middle" fill="#d7e6ec" font-family="Liberation Sans, Arial, sans-serif" font-size="26">view Social Security as important</text>
+  <path d="M500 168 A78 78 0 0 1 656 168" fill="none" stroke="#d8d1c4" stroke-width="8"/>
+  <path d="M500 168 A78 78 0 0 1 652 188" fill="none" stroke="#8f3d2c" stroke-width="8"/>
+  <text x="500" y="292" fill="#1c1917" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="500">95%</text>
+  <text x="504" y="340" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="24">view Social Security</text>
+  <text x="504" y="372" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="24">as important</text>
 </svg>
