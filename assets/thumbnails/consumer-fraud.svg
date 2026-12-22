@@ -1,34 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Fraud shield and alert motif beside the 2024, 2025, and 2026 annual consumer fraud survey waves">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Annual consumer fraud surveys from 2024 to 2026">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#102838"/>
       <stop offset="1" stop-color="#0b1c28"/>
     </linearGradient>
-    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4ec4d4"/>
-      <stop offset="1" stop-color="#1d6f82"/>
-    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="36%" r="42%">
+      <stop offset="0" stop-color="#1f6f84" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#0b1c28" stop-opacity="0"/>
+    </radialGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M36 0H0V36" fill="none" stroke="#1c3d50" stroke-width="1"/>
     </pattern>
   </defs>
   <rect width="960" height="540" fill="url(#bg)"/>
-  <rect width="960" height="540" fill="url(#grid)" opacity=".55"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity=".45"/>
+  <rect width="960" height="540" fill="url(#glow)"/>
   <rect x="0" y="0" width="8" height="540" fill="#4ec4d4"/>
-  <rect x="48" y="36" width="188" height="28" rx="14" fill="#16384a"/>
-  <text x="142" y="55" text-anchor="middle" fill="#9fd8e2" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">ANNUAL SURVEYS</text>
-
-  <g transform="translate(118,108)">
-    <path d="M150 18 l118 42 v92 c0 86-50 146-118 176-68-30-118-90-118-176V60z" fill="url(#shield)"/>
-    <path d="M150 52 l86 30 v70 c0 64-36 110-86 134-50-24-86-70-86-134V82z" fill="#102838"/>
-    <path d="M150 118 v78" stroke="#e2b15a" stroke-width="14" stroke-linecap="round"/>
-    <circle cx="150" cy="226" r="10" fill="#e2b15a"/>
+  <g fill="none" stroke="#4ec4d4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(480 168)">
+    <path d="M0 -68 L58 -46 V8 C58 46 34 72 0 86 C-34 72 -58 46 -58 8 V-46 Z"/>
   </g>
-
-  <rect x="500" y="128" width="360" height="84" rx="14" fill="#132f40" stroke="#2a5164"/>
-  <text x="680" y="180" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Serif, Georgia, serif" font-size="32">2024 survey wave</text>
-  <rect x="500" y="228" width="360" height="84" rx="14" fill="#132f40" stroke="#2a5164"/>
-  <text x="680" y="280" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Serif, Georgia, serif" font-size="32">2025 survey wave</text>
-  <rect x="500" y="328" width="360" height="84" rx="14" fill="#132f40" stroke="#2a5164"/>
-  <text x="680" y="380" text-anchor="middle" fill="#e2b15a" font-family="Liberation Serif, Georgia, serif" font-size="32">2026 survey wave</text>
+  <text x="480" y="348" text-anchor="middle" fill="#e2b15a" font-family="Liberation Serif, Georgia, serif" font-size="72" font-weight="700">2024–2026</text>
+  <text x="480" y="404" text-anchor="middle" fill="#d7e6ec" font-family="Liberation Sans, Arial, sans-serif" font-size="26">annual fraud surveys</text>
 </svg>
