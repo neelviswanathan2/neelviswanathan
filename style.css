@@ -76,6 +76,7 @@ h3{font-size:18px;line-height:1.35;letter-spacing:-.015em;margin-bottom:8px}
 .hero .lead{font-size:19px;line-height:1.65;color:#2c4250;margin-bottom:0;max-width:760px}
 .hero .lead strong{color:var(--navy);font-weight:750}
 .hero-links{display:flex;flex-wrap:wrap;gap:25px;margin-top:26px;font-size:14px;font-weight:600}
+.hero-links a{overflow-wrap:anywhere}
 .hero-stats{
   display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;
   margin-top:30px
@@ -83,7 +84,6 @@ h3{font-size:18px;line-height:1.35;letter-spacing:-.015em;margin-bottom:8px}
 .hero-stats div{
   background:var(--card);
   border:1px solid #d3e3e8;
-  border-top:3px solid var(--accent);
   border-radius:8px;
   padding:14px 14px 13px;
   box-shadow:0 6px 16px rgba(18,48,68,.04);
