@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="GenNext generational public opinion thumbnail">
+  <rect width="960" height="540" fill="#f4f7f8"/>
+  <rect x="0" y="0" width="12" height="540" fill="#176276"/>
+  <text x="56" y="78" fill="#176276" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="3">MARIST POLL · 2023–2024</text>
+  <text x="56" y="148" fill="#192a34" font-family="Georgia, 'Times New Roman', serif" font-size="42">GenNext public opinion</text>
+  <text x="56" y="188" fill="#5b6b74" font-family="Arial, sans-serif" font-size="20">Three studies · questionnaire to publication</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="56" y="240" width="250" height="180" rx="6" fill="#ffffff" stroke="#d5e0e3"/>
+    <text x="78" y="286" fill="#176276" font-size="14" font-weight="700">FALL 2023</text>
+    <text x="78" y="328" fill="#192a34" font-size="24">Marijuana</text>
+    <text x="78" y="360" fill="#192a34" font-size="24">legalization</text>
+    <rect x="330" y="240" width="250" height="180" rx="6" fill="#ffffff" stroke="#d5e0e3"/>
+    <text x="352" y="286" fill="#176276" font-size="14" font-weight="700">SPRING 2024</text>
+    <text x="352" y="328" fill="#192a34" font-size="24">Abortion</text>
+    <text x="352" y="360" fill="#192a34" font-size="24">attitudes</text>
+    <rect x="604" y="240" width="250" height="180" rx="6" fill="#ffffff" stroke="#d5e0e3"/>
+    <text x="626" y="286" fill="#176276" font-size="14" font-weight="700">FALL 2024</text>
+    <text x="626" y="328" fill="#192a34" font-size="24">Presidential</text>
+    <text x="626" y="360" fill="#192a34" font-size="24">election</text>
+  </g>
+</svg>
