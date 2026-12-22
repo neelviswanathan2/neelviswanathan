@@ -1,17 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Financial Security Trends 2026 thumbnail">
-  <rect width="960" height="540" fill="#f4f7f8"/>
-  <rect x="0" y="0" width="12" height="540" fill="#176276"/>
-  <text x="56" y="78" fill="#176276" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="3">AARP RESEARCH · JANUARY 2026</text>
-  <text x="56" y="148" fill="#192a34" font-family="Georgia, 'Times New Roman', serif" font-size="40">Financial Security Trends</text>
-  <text x="56" y="188" fill="#5b6b74" font-family="Arial, sans-serif" font-size="20">Secondary SPSS analysis · adults 30+</text>
-  <g font-family="Arial, sans-serif">
-    <text x="56" y="300" fill="#176276" font-size="72" font-weight="700">42%</text>
-    <text x="56" y="340" fill="#41545e" font-size="20">felt financially insecure</text>
-    <text x="360" y="300" fill="#176276" font-size="72" font-weight="700">40%</text>
-    <text x="360" y="340" fill="#41545e" font-size="20">in January 2025</text>
-    <text x="640" y="300" fill="#176276" font-size="72" font-weight="700">72%</text>
-    <text x="640" y="340" fill="#41545e" font-size="20">worried prices would</text>
-    <text x="640" y="368" fill="#41545e" font-size="20">outpace income</text>
-  </g>
-  <text x="56" y="490" fill="#5b6b74" font-family="Arial, sans-serif" font-size="18">Frequencies, crosstabs, charts, and figure validation</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Chart showing 42 percent of adults 30-plus felt financially insecure in January 2026, compared with 40 percent in January 2025, and 72 percent worried prices would outpace income">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102838"/>
+      <stop offset="1" stop-color="#0b1c28"/>
+    </linearGradient>
+    <linearGradient id="barA" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#1d6f82"/>
+      <stop offset="1" stop-color="#4ec4d4"/>
+    </linearGradient>
+    <linearGradient id="barB" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#c9843a"/>
+      <stop offset="1" stop-color="#e2b15a"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#1c3d50" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity=".55"/>
+  <rect x="0" y="0" width="8" height="540" fill="#4ec4d4"/>
+  <rect x="48" y="36" width="148" height="28" rx="14" fill="#16384a"/>
+  <text x="122" y="55" text-anchor="middle" fill="#9fd8e2" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">ADULTS 30+</text>
+
+  <text x="48" y="108" fill="#d7e6ec" font-family="Liberation Sans, Arial, sans-serif" font-size="18">Felt financially insecure</text>
+  <line x1="48" y1="430" x2="560" y2="430" stroke="#2b5164" stroke-width="2"/>
+  <line x1="48" y1="370" x2="560" y2="370" stroke="#1c3d50" stroke-width="1"/>
+  <line x1="48" y1="310" x2="560" y2="310" stroke="#1c3d50" stroke-width="1"/>
+  <line x1="48" y1="250" x2="560" y2="250" stroke="#1c3d50" stroke-width="1"/>
+  <line x1="48" y1="190" x2="560" y2="190" stroke="#1c3d50" stroke-width="1"/>
+
+  <rect x="128" y="246" width="92" height="184" rx="6" fill="url(#barA)"/>
+  <rect x="292" y="238" width="92" height="192" rx="6" fill="url(#barB)"/>
+  <text x="174" y="228" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Serif, Georgia, serif" font-size="36" font-weight="700">40%</text>
+  <text x="338" y="220" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Serif, Georgia, serif" font-size="36" font-weight="700">42%</text>
+  <text x="174" y="460" text-anchor="middle" fill="#d7e6ec" font-family="Liberation Sans, Arial, sans-serif" font-size="18">January 2025</text>
+  <text x="338" y="460" text-anchor="middle" fill="#d7e6ec" font-family="Liberation Sans, Arial, sans-serif" font-size="18">January 2026</text>
+  <text x="174" y="484" text-anchor="middle" fill="#b7c9d2" font-family="Liberation Sans, Arial, sans-serif" font-size="15">financially insecure</text>
+  <text x="338" y="484" text-anchor="middle" fill="#b7c9d2" font-family="Liberation Sans, Arial, sans-serif" font-size="15">financially insecure</text>
+
+  <rect x="612" y="118" width="300" height="304" rx="16" fill="#132f40" stroke="#2a5164"/>
+  <text x="762" y="230" text-anchor="middle" fill="#e2b15a" font-family="Liberation Serif, Georgia, serif" font-size="84" font-weight="700">72%</text>
+  <text x="762" y="286" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Sans, Arial, sans-serif" font-size="22">worry prices will</text>
+  <text x="762" y="316" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Sans, Arial, sans-serif" font-size="22">outpace income</text>
+  <rect x="690" y="348" width="144" height="4" rx="2" fill="#e2b15a"/>
 </svg>

@@ -1,21 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="GenNext generational public opinion thumbnail">
-  <rect width="960" height="540" fill="#f4f7f8"/>
-  <rect x="0" y="0" width="12" height="540" fill="#176276"/>
-  <text x="56" y="78" fill="#176276" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="3">MARIST POLL · 2023–2024</text>
-  <text x="56" y="148" fill="#192a34" font-family="Georgia, 'Times New Roman', serif" font-size="42">GenNext public opinion</text>
-  <text x="56" y="188" fill="#5b6b74" font-family="Arial, sans-serif" font-size="20">Three studies · questionnaire to publication</text>
-  <g font-family="Arial, sans-serif">
-    <rect x="56" y="240" width="250" height="180" rx="6" fill="#ffffff" stroke="#d5e0e3"/>
-    <text x="78" y="286" fill="#176276" font-size="14" font-weight="700">FALL 2023</text>
-    <text x="78" y="328" fill="#192a34" font-size="24">Marijuana</text>
-    <text x="78" y="360" fill="#192a34" font-size="24">legalization</text>
-    <rect x="330" y="240" width="250" height="180" rx="6" fill="#ffffff" stroke="#d5e0e3"/>
-    <text x="352" y="286" fill="#176276" font-size="14" font-weight="700">SPRING 2024</text>
-    <text x="352" y="328" fill="#192a34" font-size="24">Abortion</text>
-    <text x="352" y="360" fill="#192a34" font-size="24">attitudes</text>
-    <rect x="604" y="240" width="250" height="180" rx="6" fill="#ffffff" stroke="#d5e0e3"/>
-    <text x="626" y="286" fill="#176276" font-size="14" font-weight="700">FALL 2024</text>
-    <text x="626" y="328" fill="#192a34" font-size="24">Presidential</text>
-    <text x="626" y="360" fill="#192a34" font-size="24">election</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Three GenNext study panels for marijuana legalization, abortion attitudes, and the 2024 presidential election">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102838"/>
+      <stop offset="1" stop-color="#0b1c28"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#1c3d50" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity=".5"/>
+  <rect x="0" y="0" width="8" height="540" fill="#4ec4d4"/>
+  <rect x="48" y="36" width="168" height="28" rx="14" fill="#16384a"/>
+  <text x="132" y="55" text-anchor="middle" fill="#9fd8e2" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">THREE STUDIES</text>
+
+  <rect x="56" y="108" width="260" height="360" rx="16" fill="#132f40" stroke="#2a5164"/>
+  <path d="M186 168 c-28 22-34 58-18 86 10-18 18-28 18-28s8 10 18 28c16-28 10-64-18-86z" fill="#4ec4d4"/>
+  <path d="M186 196 v78" stroke="#7ad4e0" stroke-width="6" stroke-linecap="round"/>
+  <text x="186" y="320" text-anchor="middle" fill="#e2b15a" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">FALL 2023</text>
+  <text x="186" y="360" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Serif, Georgia, serif" font-size="26">Marijuana</text>
+  <text x="186" y="394" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Serif, Georgia, serif" font-size="26">legalization</text>
+
+  <rect x="350" y="108" width="260" height="360" rx="16" fill="#132f40" stroke="#2a5164"/>
+  <rect x="430" y="168" width="100" height="118" rx="10" fill="none" stroke="#e2b15a" stroke-width="7"/>
+  <path d="M450 198 h60 M450 226 h60 M450 254 h40" stroke="#e2b15a" stroke-width="6" stroke-linecap="round"/>
+  <text x="480" y="320" text-anchor="middle" fill="#e2b15a" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">SPRING 2024</text>
+  <text x="480" y="360" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Serif, Georgia, serif" font-size="26">Abortion</text>
+  <text x="480" y="394" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Serif, Georgia, serif" font-size="26">attitudes</text>
+
+  <rect x="644" y="108" width="260" height="360" rx="16" fill="#132f40" stroke="#2a5164"/>
+  <rect x="722" y="168" width="104" height="92" rx="8" fill="none" stroke="#4ec4d4" stroke-width="8"/>
+  <path d="M746 214 l22 22 40-48" fill="none" stroke="#e2b15a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="774" y="320" text-anchor="middle" fill="#e2b15a" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">FALL 2024</text>
+  <text x="774" y="360" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Serif, Georgia, serif" font-size="26">Presidential</text>
+  <text x="774" y="394" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Serif, Georgia, serif" font-size="26">election</text>
 </svg>
