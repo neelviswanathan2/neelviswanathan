@@ -1,20 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Interactive teller machines thumbnail">
-  <rect width="960" height="540" fill="#f4f7f8"/>
-  <rect x="0" y="0" width="12" height="540" fill="#176276"/>
-  <text x="56" y="78" fill="#176276" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="3">AARP RESEARCH · 2026</text>
-  <text x="56" y="148" fill="#192a34" font-family="Georgia, 'Times New Roman', serif" font-size="42">Interactive teller machines</text>
-  <text x="56" y="188" fill="#5b6b74" font-family="Arial, sans-serif" font-size="20">Secondary SPSS analysis · banking technology</text>
-  <rect x="56" y="236" width="280" height="210" rx="10" fill="#ffffff" stroke="#c5d4d8" stroke-width="3"/>
-  <rect x="86" y="266" width="220" height="110" rx="4" fill="#e7eef0"/>
-  <rect x="116" y="396" width="160" height="18" rx="3" fill="#176276"/>
-  <g font-family="Arial, sans-serif" fill="#41545e" font-size="22">
-    <text x="380" y="290">Familiarity</text>
-    <text x="380" y="340">Reported use</text>
-    <text x="380" y="390">Attitudes and barriers</text>
-  </g>
-  <g fill="#176276">
-    <rect x="700" y="274" width="160" height="12" rx="6"/>
-    <rect x="700" y="324" width="120" height="12" rx="6"/>
-    <rect x="700" y="374" width="90" height="12" rx="6"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Modern banking kiosk interface with a video teller screen and simple transaction controls">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102838"/>
+      <stop offset="1" stop-color="#0b1c28"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b4d60"/>
+      <stop offset="1" stop-color="#123544"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#1c3d50" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity=".55"/>
+  <rect x="0" y="0" width="8" height="540" fill="#4ec4d4"/>
+  <rect x="48" y="36" width="176" height="28" rx="14" fill="#16384a"/>
+  <text x="136" y="55" text-anchor="middle" fill="#9fd8e2" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">BANKING KIOSK</text>
+
+  <rect x="250" y="86" width="460" height="390" rx="22" fill="#173646" stroke="#3a6d7e" stroke-width="3"/>
+  <rect x="286" y="118" width="388" height="230" rx="12" fill="url(#screen)"/>
+  <circle cx="390" cy="214" r="34" fill="#4ec4d4"/>
+  <rect x="366" y="256" width="48" height="52" rx="16" fill="#4ec4d4"/>
+  <rect x="470" y="176" width="160" height="14" rx="7" fill="#7ad4e0"/>
+  <rect x="470" y="206" width="128" height="12" rx="6" fill="#3d7384"/>
+  <rect x="470" y="232" width="146" height="12" rx="6" fill="#3d7384"/>
+  <rect x="470" y="258" width="98" height="12" rx="6" fill="#e2b15a"/>
+  <rect x="286" y="368" width="112" height="72" rx="10" fill="#214858"/>
+  <rect x="424" y="368" width="112" height="72" rx="10" fill="#214858"/>
+  <rect x="562" y="368" width="112" height="72" rx="10" fill="#e2b15a"/>
+  <circle cx="342" cy="404" r="10" fill="#7ad4e0"/>
+  <circle cx="480" cy="404" r="10" fill="#7ad4e0"/>
+  <circle cx="618" cy="404" r="10" fill="#102838"/>
 </svg>

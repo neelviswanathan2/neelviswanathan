@@ -1,22 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Consumer fraud research thumbnail">
-  <rect width="960" height="540" fill="#f4f7f8"/>
-  <rect x="0" y="0" width="12" height="540" fill="#176276"/>
-  <text x="56" y="78" fill="#176276" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="3">AARP RESEARCH · 2024–2026</text>
-  <text x="56" y="148" fill="#192a34" font-family="Georgia, 'Times New Roman', serif" font-size="42">Consumer fraud</text>
-  <text x="56" y="188" fill="#5b6b74" font-family="Arial, sans-serif" font-size="20">Secondary SPSS analysis and data validation</text>
-  <g fill="none" stroke="#176276" stroke-width="3">
-    <rect x="56" y="240" width="520" height="200" rx="6"/>
-    <path d="M90 390 L180 340 L270 355 L360 290 L450 310 L540 250"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Fraud shield and alert motif beside the 2024, 2025, and 2026 annual consumer fraud survey waves">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102838"/>
+      <stop offset="1" stop-color="#0b1c28"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4ec4d4"/>
+      <stop offset="1" stop-color="#1d6f82"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#1c3d50" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity=".55"/>
+  <rect x="0" y="0" width="8" height="540" fill="#4ec4d4"/>
+  <rect x="48" y="36" width="188" height="28" rx="14" fill="#16384a"/>
+  <text x="142" y="55" text-anchor="middle" fill="#9fd8e2" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">ANNUAL SURVEYS</text>
+
+  <g transform="translate(118,108)">
+    <path d="M150 18 l118 42 v92 c0 86-50 146-118 176-68-30-118-90-118-176V60z" fill="url(#shield)"/>
+    <path d="M150 52 l86 30 v70 c0 64-36 110-86 134-50-24-86-70-86-134V82z" fill="#102838"/>
+    <path d="M150 118 v78" stroke="#e2b15a" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="150" cy="226" r="10" fill="#e2b15a"/>
   </g>
-  <g fill="#176276">
-    <circle cx="90" cy="390" r="6"/>
-    <circle cx="180" cy="340" r="6"/>
-    <circle cx="270" cy="355" r="6"/>
-    <circle cx="360" cy="290" r="6"/>
-    <circle cx="450" cy="310" r="6"/>
-    <circle cx="540" cy="250" r="6"/>
-  </g>
-  <text x="620" y="300" fill="#176276" font-family="Arial, sans-serif" font-size="28" font-weight="700">R regression</text>
-  <text x="620" y="338" fill="#41545e" font-family="Arial, sans-serif" font-size="20">Annual surveys</text>
-  <text x="620" y="366" fill="#41545e" font-family="Arial, sans-serif" font-size="20">2024–2026</text>
+
+  <rect x="500" y="128" width="360" height="84" rx="14" fill="#132f40" stroke="#2a5164"/>
+  <text x="680" y="180" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Serif, Georgia, serif" font-size="32">2024 survey wave</text>
+  <rect x="500" y="228" width="360" height="84" rx="14" fill="#132f40" stroke="#2a5164"/>
+  <text x="680" y="280" text-anchor="middle" fill="#f4f8fa" font-family="Liberation Serif, Georgia, serif" font-size="32">2025 survey wave</text>
+  <rect x="500" y="328" width="360" height="84" rx="14" fill="#132f40" stroke="#2a5164"/>
+  <text x="680" y="380" text-anchor="middle" fill="#e2b15a" font-family="Liberation Serif, Georgia, serif" font-size="32">2026 survey wave</text>
 </svg>

@@ -1,17 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="2026 election polling thumbnail">
-  <rect width="960" height="540" fill="#f4f7f8"/>
-  <rect x="0" y="0" width="12" height="540" fill="#176276"/>
-  <text x="56" y="78" fill="#176276" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="3">AARP RESEARCH · 2026</text>
-  <text x="56" y="148" fill="#192a34" font-family="Georgia, 'Times New Roman', serif" font-size="42">2026 election polling</text>
-  <text x="56" y="188" fill="#5b6b74" font-family="Arial, sans-serif" font-size="20">Nine battleground states · 43 congressional districts</text>
-  <g transform="translate(56,240)">
-    <rect x="0" y="120" width="70" height="90" fill="#176276"/>
-    <rect x="92" y="78" width="70" height="132" fill="#2f7f90"/>
-    <rect x="184" y="48" width="70" height="162" fill="#176276"/>
-    <rect x="276" y="96" width="70" height="114" fill="#7aa8b3"/>
-    <rect x="368" y="30" width="70" height="180" fill="#0f4c5c"/>
-    <rect x="460" y="66" width="70" height="144" fill="#2f7f90"/>
-    <rect x="552" y="108" width="70" height="102" fill="#176276"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Editorial map graphic for polling in nine battleground states and 43 congressional districts">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102838"/>
+      <stop offset="1" stop-color="#0b1c28"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#1c3d50" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity=".5"/>
+  <rect x="0" y="0" width="8" height="540" fill="#4ec4d4"/>
+
+  <path d="M108 248
+           L126 214
+           L158 198
+           L196 206
+           L214 186
+           L252 178
+           L292 186
+           L328 168
+           L372 176
+           L412 162
+           L456 176
+           L492 204
+           L508 238
+           L496 268
+           L512 300
+           L494 332
+           L468 348
+           L456 386
+           L438 368
+           L412 352
+           L378 366
+           L342 354
+           L308 370
+           L272 356
+           L236 368
+           L200 350
+           L168 360
+           L140 332
+           L120 298
+           L108 270 Z"
+        fill="#16384a" stroke="#4ec4d4" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M214 186 L252 178 L268 206 L246 228 L214 216 Z" fill="#1f5568"/>
+  <path d="M328 168 L372 176 L384 206 L356 226 L324 208 Z" fill="#1f5568"/>
+  <path d="M412 162 L456 176 L468 206 L440 226 L408 206 Z" fill="#1f5568"/>
+  <path d="M168 250 L206 242 L222 272 L198 298 L164 284 Z" fill="#1f5568"/>
+  <path d="M250 242 L292 236 L308 268 L282 294 L246 280 Z" fill="#1f5568"/>
+  <path d="M336 236 L378 230 L394 262 L368 290 L332 276 Z" fill="#1f5568"/>
+  <path d="M200 312 L236 306 L250 334 L226 356 L196 342 Z" fill="#1f5568"/>
+  <path d="M272 308 L310 302 L324 332 L298 356 L268 340 Z" fill="#1f5568"/>
+  <path d="M412 300 L448 296 L460 326 L436 350 L408 334 Z" fill="#1f5568"/>
+  <g fill="#e2b15a">
+    <circle cx="240" cy="202" r="6"/>
+    <circle cx="354" cy="196" r="6"/>
+    <circle cx="438" cy="194" r="6"/>
+    <circle cx="192" cy="270" r="6"/>
+    <circle cx="276" cy="264" r="6"/>
+    <circle cx="362" cy="260" r="6"/>
+    <circle cx="222" cy="330" r="6"/>
+    <circle cx="296" cy="328" r="6"/>
+    <circle cx="434" cy="322" r="6"/>
   </g>
-  <text x="56" y="500" fill="#176276" font-family="Arial, sans-serif" font-size="18" font-weight="700">AAPOR annual conference · May 2027</text>
+
+  <rect x="560" y="128" width="320" height="128" rx="16" fill="#132f40" stroke="#2a5164"/>
+  <text x="720" y="196" text-anchor="middle" fill="#4ec4d4" font-family="Liberation Serif, Georgia, serif" font-size="56" font-weight="700">9</text>
+  <text x="720" y="230" text-anchor="middle" fill="#d7e6ec" font-family="Liberation Sans, Arial, sans-serif" font-size="20">battleground states</text>
+
+  <rect x="560" y="280" width="320" height="128" rx="16" fill="#132f40" stroke="#2a5164"/>
+  <text x="720" y="348" text-anchor="middle" fill="#e2b15a" font-family="Liberation Serif, Georgia, serif" font-size="56" font-weight="700">43</text>
+  <text x="720" y="382" text-anchor="middle" fill="#d7e6ec" font-family="Liberation Sans, Arial, sans-serif" font-size="20">congressional districts</text>
 </svg>
