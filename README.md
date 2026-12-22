@@ -1,12 +1,18 @@
-Neel Viswanathan - Research Portfolio
+# Neel Viswanathan
 
-Upload the entire contents of this ZIP to the root of your GitHub Pages repository. Keep style.css and the assets folder alongside index.html and the eight research project pages.
+Research portfolio for **Neel Viswanathan**, Consumer Insights Researcher at AARP and MPP candidate at Indiana University’s Paul H. O’Neill School of Public and Environmental Affairs.
 
-Each project page now contains research overview, contributions, methods, interpretation, and public links where verified. Claims are limited to documented or user-confirmed responsibilities. Verify publication dates, conference details, and public sharing permissions before publishing.
+The site presents published AARP and Marist Poll research, secondary SPSS analysis and data validation on additional AARP studies, academic econometrics and policy work, Poll Hub production, and professional experience.
 
+**Live site:** [https://neelviswanathan2.github.io/neelviswanathan/](https://neelviswanathan2.github.io/neelviswanathan/)
 
-Embedded PDF reports are in reports/. Upload the entire reports folder alongside the HTML pages.
-Three distinct public AARP reports are included: dementia awareness, adventure travel, and event travel.
-The report authorship is documented on the final page of each embedded report.
+## Contents
 
-Report viewers are placed immediately after Research Overview on all three AARP published-study pages.
+- `index.html` — homepage with research, experience, Poll Hub, and contact
+- Project pages for published studies, AARP support projects, and academic research
+- `reports/` — embedded PDFs for published AARP reports and academic papers
+- `assets/` — logos used on the site
+- `assets/thumbnails/` — optimized report-cover and editorial card thumbnails
+- `style.css` — shared visual design
+
+This is a personal portfolio. It is not an official AARP or Marist Poll website.

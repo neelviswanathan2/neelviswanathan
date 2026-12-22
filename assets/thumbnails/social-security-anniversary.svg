@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Social Security 91st Anniversary thumbnail">
+  <rect width="960" height="540" fill="#f4f7f8"/>
+  <rect x="0" y="0" width="12" height="540" fill="#176276"/>
+  <text x="56" y="78" fill="#176276" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="3">AARP RESEARCH · 2026</text>
+  <text x="56" y="148" fill="#192a34" font-family="Georgia, 'Times New Roman', serif" font-size="40">Social Security 91st Anniversary</text>
+  <text x="56" y="188" fill="#5b6b74" font-family="Arial, sans-serif" font-size="20">Secondary SPSS analysis · n=1,084 adults</text>
+  <g font-family="Arial, sans-serif">
+    <text x="56" y="310" fill="#176276" font-size="84" font-weight="700">95%</text>
+    <text x="56" y="352" fill="#41545e" font-size="22">viewed Social Security as important</text>
+    <text x="520" y="310" fill="#176276" font-size="84" font-weight="700">91%</text>
+    <text x="520" y="352" fill="#41545e" font-size="22">supported congressional action</text>
+  </g>
+  <text x="56" y="490" fill="#5b6b74" font-family="Arial, sans-serif" font-size="18">Findings, presentation charts, and two verification passes</text>
+</svg>

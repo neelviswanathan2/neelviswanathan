@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Consumer fraud research thumbnail">
+  <rect width="960" height="540" fill="#f4f7f8"/>
+  <rect x="0" y="0" width="12" height="540" fill="#176276"/>
+  <text x="56" y="78" fill="#176276" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="3">AARP RESEARCH · 2024–2026</text>
+  <text x="56" y="148" fill="#192a34" font-family="Georgia, 'Times New Roman', serif" font-size="42">Consumer fraud</text>
+  <text x="56" y="188" fill="#5b6b74" font-family="Arial, sans-serif" font-size="20">Secondary SPSS analysis and data validation</text>
+  <g fill="none" stroke="#176276" stroke-width="3">
+    <rect x="56" y="240" width="520" height="200" rx="6"/>
+    <path d="M90 390 L180 340 L270 355 L360 290 L450 310 L540 250"/>
+  </g>
+  <g fill="#176276">
+    <circle cx="90" cy="390" r="6"/>
+    <circle cx="180" cy="340" r="6"/>
+    <circle cx="270" cy="355" r="6"/>
+    <circle cx="360" cy="290" r="6"/>
+    <circle cx="450" cy="310" r="6"/>
+    <circle cx="540" cy="250" r="6"/>
+  </g>
+  <text x="620" y="300" fill="#176276" font-family="Arial, sans-serif" font-size="28" font-weight="700">R regression</text>
+  <text x="620" y="338" fill="#41545e" font-family="Arial, sans-serif" font-size="20">Annual surveys</text>
+  <text x="620" y="366" fill="#41545e" font-family="Arial, sans-serif" font-size="20">2024–2026</text>
+</svg>
