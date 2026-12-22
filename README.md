@@ -8,11 +8,11 @@ The site presents published AARP and Marist Poll research, secondary SPSS analys
 
 ## Contents
 
-- `index.html` — homepage with research, experience, Poll Hub, and contact
-- Project pages for published studies, AARP support projects, and academic research
+- `index.html` — homepage with hero bio, impact highlights, clickable project cards, experience, and contact
+- Project pages for published studies, AARP support projects, academic research, and Poll Hub
 - `reports/` — embedded PDFs for published AARP reports and academic papers
 - `assets/` — logos used on the site
-- `assets/thumbnails/` — optimized report-cover and editorial card thumbnails
+- `assets/thumbnails/` — optimized report-cover and editorial card thumbnails used on the homepage
 - `style.css` — shared visual design
 
 This is a personal portfolio. It is not an official AARP or Marist Poll website.
