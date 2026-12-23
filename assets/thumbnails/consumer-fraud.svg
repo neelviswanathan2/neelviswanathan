@@ -1,10 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Annual consumer fraud surveys from 2024 to 2026">
-  <rect width="960" height="540" fill="#f7f5f0"/>
-  <rect x="48" y="48" width="864" height="444" fill="none" stroke="#d8d1c4" stroke-width="1"/>
-  <text x="80" y="96" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="18">AARP Research</text>
-  <g fill="none" stroke="#1c1917" stroke-width="2.4">
-    <path d="M168 168 L268 196 V268 C268 328 226 368 168 392 C110 368 68 328 68 268 V196 Z" transform="translate(70 0)"/>
-  </g>
-  <text x="430" y="268" fill="#1c1917" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="500">2024-2026</text>
-  <text x="434" y="318" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="24">annual fraud surveys</text>
+  <rect width="960" height="540" fill="#f3f5f7"/>
+  <rect x="24" y="24" width="912" height="492" fill="#ffffff" stroke="#d0d7e0" stroke-width="1"/>
+  <text x="56" y="68" fill="#3d6570" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="1.4">AARP RESEARCH, 2026</text>
+  <text x="56" y="118" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="28" font-weight="600">Consumer fraud surveys</text>
+  <line x1="120" y1="280" x2="840" y2="280" stroke="#d0d7e0" stroke-width="2"/>
+  <circle cx="200" cy="280" r="10" fill="#1b365d"/>
+  <text x="200" y="240" text-anchor="middle" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="32" font-weight="600">2024</text>
+  <text x="200" y="328" text-anchor="middle" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15">Annual survey</text>
+  <circle cx="480" cy="280" r="10" fill="#1b365d"/>
+  <text x="480" y="240" text-anchor="middle" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="32" font-weight="600">2025</text>
+  <text x="480" y="328" text-anchor="middle" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15">Annual survey</text>
+  <circle cx="760" cy="280" r="10" fill="#1b365d"/>
+  <text x="760" y="240" text-anchor="middle" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="32" font-weight="600">2026</text>
+  <text x="760" y="328" text-anchor="middle" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15">Annual survey</text>
+  <text x="56" y="400" fill="#12171e" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="18">Secondary SPSS analysis and source-table checks</text>
+  <text x="56" y="436" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15">Related R regression on annual surveys from 2024 to 2026</text>
 </svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="74 percent recognized physical activity, 39 percent hearing loss, 23 percent vision loss">
+  <rect width="960" height="540" fill="#f3f5f7"/>
+  <rect x="24" y="24" width="912" height="492" fill="#ffffff" stroke="#d0d7e0" stroke-width="1"/>
+  <text x="56" y="68" fill="#3d6570" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="1.4">AARP RESEARCH, AUGUST 2026</text>
+  <text x="56" y="118" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="28" font-weight="600">Recognized dementia risk factors</text>
+  <text x="56" y="168" fill="#12171e" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="16">Physical activity</text>
+  <text x="904" y="168" text-anchor="end" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="20" font-weight="600">74%</text>
+  <rect x="56" y="180" width="848" height="10" fill="#d9e1ea"/>
+  <rect x="56" y="180" width="627.5" height="10" fill="#1b365d"/>
+  <text x="56" y="246" fill="#12171e" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="16">Hearing loss</text>
+  <text x="904" y="246" text-anchor="end" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="20" font-weight="600">39%</text>
+  <rect x="56" y="258" width="848" height="10" fill="#d9e1ea"/>
+  <rect x="56" y="258" width="330.7" height="10" fill="#1b365d"/>
+  <text x="56" y="324" fill="#12171e" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="16">Vision loss</text>
+  <text x="904" y="324" text-anchor="end" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="20" font-weight="600">23%</text>
+  <rect x="56" y="336" width="848" height="10" fill="#d9e1ea"/>
+  <rect x="56" y="336" width="195.0" height="10" fill="#1b365d"/>
+  <text x="56" y="492" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="14">Adults 50 and older. Three national surveys, n=1,032, 1,032, and 1,077.</text>
+</svg>
