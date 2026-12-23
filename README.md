@@ -12,7 +12,7 @@ The site presents published AARP and Marist Poll research, Vital Voices fact she
 - Project pages for published studies, Vital Voices, the Monthly Polling Digest, AARP support projects, academic research, and Poll Hub
 - `reports/`: embedded PDFs for published AARP reports and academic papers
 - `assets/`: logos and professional headshot used on the site
-- `assets/thumbnails/`: report-cover and editorial card thumbnails used on the homepage
+- `assets/thumbnails/`: publication-grade data plates, report covers, and academic paper covers used on the homepage
 - `style.css`: shared visual design
 
 This is a personal portfolio. It is not an official AARP or Marist Poll website.

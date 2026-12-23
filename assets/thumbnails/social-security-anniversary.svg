@@ -1,23 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="95 percent view Social Security as important">
-  <rect width="960" height="540" fill="#f7f5f0"/>
-  <rect x="48" y="48" width="864" height="444" fill="none" stroke="#d8d1c4" stroke-width="1"/>
-  <text x="80" y="96" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="18">AARP Research, 2026</text>
-  <g fill="none" stroke="#1c1917" stroke-width="2.2" stroke-linecap="square">
-    <path d="M148 412 H392"/>
-    <path d="M164 412 V248"/>
-    <path d="M376 412 V248"/>
-    <path d="M140 248 H400"/>
-    <path d="M176 248 V230 H364 V248"/>
-    <path d="M196 230 V214 H344 V230"/>
-    <path d="M216 214 H324"/>
-    <path d="M228 412 V286"/>
-    <path d="M270 412 V286"/>
-    <path d="M312 412 V286"/>
-    <path d="M156 428 H384"/>
-  </g>
-  <path d="M500 168 A78 78 0 0 1 656 168" fill="none" stroke="#d8d1c4" stroke-width="8"/>
-  <path d="M500 168 A78 78 0 0 1 652 188" fill="none" stroke="#8f3d2c" stroke-width="8"/>
-  <text x="500" y="292" fill="#1c1917" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="500">95%</text>
-  <text x="504" y="340" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="24">view Social Security</text>
-  <text x="504" y="372" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="24">as important</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="95 percent view Social Security as important; 91 percent support congressional action">
+  <rect width="960" height="540" fill="#f3f5f7"/>
+  <rect x="24" y="24" width="912" height="492" fill="#ffffff" stroke="#d0d7e0" stroke-width="1"/>
+  <text x="56" y="68" fill="#3d6570" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="1.4">AARP RESEARCH, 2026</text>
+  <text x="56" y="118" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="28" font-weight="600">Social Security 91st anniversary</text>
+  <text x="56" y="168" fill="#12171e" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="16">View Social Security as important</text>
+  <text x="904" y="168" text-anchor="end" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="20" font-weight="600">95%</text>
+  <rect x="56" y="180" width="848" height="10" fill="#d9e1ea"/>
+  <rect x="56" y="180" width="805.6" height="10" fill="#1b365d"/>
+  <text x="56" y="246" fill="#12171e" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="16">Support congressional action to protect it</text>
+  <text x="904" y="246" text-anchor="end" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="20" font-weight="600">91%</text>
+  <rect x="56" y="258" width="848" height="10" fill="#d9e1ea"/>
+  <rect x="56" y="258" width="771.7" height="10" fill="#1b365d"/>
+  <text x="56" y="492" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="14">Survey of 1,084 adults. Secondary SPSS analysis and two verification passes.</text>
 </svg>

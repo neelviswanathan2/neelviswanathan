@@ -1,34 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Housing accessibility">
-  <rect width="960" height="540" fill="#f4f1ea"/>
-  <rect x="48" y="48" width="864" height="444" fill="none" stroke="#cfc6b6" stroke-width="1"/>
-  <g stroke="#d8d1c4" stroke-width="1">
-    <path d="M80 120 H430"/>
-    <path d="M80 168 H430"/>
-    <path d="M80 216 H430"/>
-    <path d="M80 264 H430"/>
-    <path d="M80 312 H430"/>
-    <path d="M80 360 H430"/>
-    <path d="M80 408 H430"/>
-    <path d="M128 88 V430"/>
-    <path d="M176 88 V430"/>
-    <path d="M224 88 V430"/>
-    <path d="M272 88 V430"/>
-    <path d="M320 88 V430"/>
-    <path d="M368 88 V430"/>
-    <path d="M416 88 V430"/>
-  </g>
-  <g fill="none" stroke="#1c1917" stroke-width="2.4">
-    <rect x="128" y="120" width="240" height="264"/>
-    <path d="M128 384 H368"/>
-    <rect x="200" y="248" width="96" height="136"/>
-    <path d="M200 248 H296"/>
-    <circle cx="280" cy="318" r="4" fill="#1c1917" stroke="none"/>
-    <path d="M176 384 V420 H320 V384"/>
-    <path d="M152 420 H344"/>
-  </g>
-  <path d="M200 384 A48 48 0 0 1 248 336" fill="none" stroke="#8f3d2c" stroke-width="2"/>
-  <text x="500" y="230" fill="#1c1917" font-family="Georgia, 'Times New Roman', serif" font-size="40">Housing</text>
-  <text x="500" y="278" fill="#1c1917" font-family="Georgia, 'Times New Roman', serif" font-size="40">accessibility</text>
-  <text x="500" y="328" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="20">Experiences, preferences,</text>
-  <text x="500" y="356" fill="#5c564e" font-family="Georgia, 'Times New Roman', serif" font-size="20">and intentions kept distinct</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Experiences, preferences, and intentions kept as separate measures">
+  <rect width="960" height="540" fill="#f3f5f7"/>
+  <rect x="24" y="24" width="912" height="492" fill="#ffffff" stroke="#d0d7e0" stroke-width="1"/>
+  <text x="56" y="68" fill="#3d6570" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="1.4">AARP RESEARCH, 2026</text>
+  <text x="56" y="118" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="28" font-weight="600">Universal design and housing</text>
+  <rect x="66.0" y="180" width="260" height="180" fill="#f3f5f7" stroke="#d0d7e0"/>
+  <rect x="66.0" y="180" width="260" height="6" fill="#1b365d"/>
+  <text x="196.0" y="230" text-anchor="middle" fill="#3d6570" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">MEASURE 01</text>
+  <text x="196.0" y="286" text-anchor="middle" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="22" font-weight="600">Experiences</text>
+  <rect x="350.0" y="180" width="260" height="180" fill="#f3f5f7" stroke="#d0d7e0"/>
+  <rect x="350.0" y="180" width="260" height="6" fill="#1b365d"/>
+  <text x="480.0" y="230" text-anchor="middle" fill="#3d6570" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">MEASURE 02</text>
+  <text x="480.0" y="286" text-anchor="middle" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="22" font-weight="600">Preferences</text>
+  <rect x="634.0" y="180" width="260" height="180" fill="#f3f5f7" stroke="#d0d7e0"/>
+  <rect x="634.0" y="180" width="260" height="6" fill="#1b365d"/>
+  <text x="764.0" y="230" text-anchor="middle" fill="#3d6570" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">MEASURE 03</text>
+  <text x="764.0" y="286" text-anchor="middle" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="22" font-weight="600">Intentions</text>
+  <text x="56" y="430" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15">Secondary SPSS analysis and publication review. Not the designated author.</text>
 </svg>
