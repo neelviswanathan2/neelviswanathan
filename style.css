@@ -14,6 +14,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+section[id], .resume-panel{scroll-margin-top:96px}
 body{
   margin:0;
   background:var(--paper);
@@ -224,6 +225,18 @@ footer .container{display:flex;justify-content:space-between;gap:20px;flex-wrap:
   display:block;width:100%;height:auto;margin:8px 0 28px;
   border:1px solid var(--line);background:#fff
 }
+.resume-panel{
+  margin-top:36px;
+  padding:24px;
+  border:1px solid var(--line);
+  background:var(--surface);
+}
+.resume-panel h3{
+  font-size:24px;
+  margin:8px 0 10px;
+}
+.resume-panel p{color:#2f3944;margin-bottom:14px}
+.resume-embed{height:760px;margin-bottom:0}
 
 .detail-page{max-width:840px;margin:0 auto;padding:44px 0 80px}
 .detail-page h1{font-size:clamp(32px,4vw,44px);margin:12px 0 10px;text-wrap:balance}
@@ -284,6 +297,8 @@ footer .container{display:flex;justify-content:space-between;gap:20px;flex-wrap:
 }
 @media(max-width:650px){
   .report-embed{height:min(70vh,480px)}
+  .resume-embed{height:min(78vh,560px)}
+  .resume-panel{padding:18px}
   .pdf-btn{width:100%}
 }
 @media(max-width:520px){

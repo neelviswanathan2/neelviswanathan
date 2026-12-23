@@ -1,62 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="52 Vital Voices fact sheets covering 50 states, DC, and Puerto Rico">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Vital Voices state-level research covering 50 states, DC, and Puerto Rico">
   <rect width="960" height="540" fill="#f3f5f7"/>
   <rect x="24" y="24" width="912" height="492" fill="#ffffff" stroke="#d0d7e0" stroke-width="1"/>
   <text x="56" y="68" fill="#3d6570" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="1.4">AARP RESEARCH, 2026</text>
-  <text x="56" y="118" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="28" font-weight="600">Vital Voices fact sheets</text>
-  <rect x="56" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="92" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="128" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="164" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="200" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="236" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="272" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="308" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="344" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="380" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="416" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="452" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="488" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="56" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="92" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="128" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="164" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="200" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="236" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="272" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="308" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="344" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="380" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="416" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="452" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="488" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="56" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="92" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="128" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="164" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="200" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="236" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="272" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="308" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="344" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="380" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="416" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="452" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="488" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="56" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="92" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="128" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="164" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="200" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="236" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="272" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="308" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="344" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="380" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="416" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="452" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="488" y="268" width="28" height="28" fill="#1b365d"/>
-  <text x="560" y="250" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="72" font-weight="600">52</text>
-  <text x="560" y="292" fill="#12171e" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="20">fact sheets</text>
-  <text x="560" y="328" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="16">50 states, DC, and Puerto Rico</text>
-  <text x="56" y="456" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15">Post-election findings reported by geography</text>
+  <text x="56" y="118" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="28" font-weight="600">Vital Voices</text>
+  <rect x="56" y="168" width="200" height="88" fill="#f3f5f7" stroke="#d0d7e0"/>
+  <rect x="56" y="168" width="200" height="6" fill="#1b365d"/>
+  <text x="156" y="220" text-anchor="middle" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="22" font-weight="600">50 states</text>
+  <rect x="276" y="168" width="200" height="88" fill="#f3f5f7" stroke="#d0d7e0"/>
+  <rect x="276" y="168" width="200" height="6" fill="#1b365d"/>
+  <text x="376" y="220" text-anchor="middle" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="22" font-weight="600">Washington, DC</text>
+  <rect x="496" y="168" width="200" height="88" fill="#f3f5f7" stroke="#d0d7e0"/>
+  <rect x="496" y="168" width="200" height="6" fill="#1b365d"/>
+  <text x="596" y="220" text-anchor="middle" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="22" font-weight="600">Puerto Rico</text>
+  <text x="56" y="320" fill="#12171e" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="20">State-level survey research on adults 50 and older</text>
+  <text x="56" y="360" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="16">Coverage across all 50 states, Washington, DC, and Puerto Rico</text>
+  <text x="56" y="456" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15">Adults 50 and older</text>
 </svg>
