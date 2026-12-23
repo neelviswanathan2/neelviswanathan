@@ -1,62 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="52 adults 50+ fact sheets using NORC CHEP data covering all 50 states, Washington, DC, and Puerto Rico">
-  <rect width="960" height="540" fill="#f3f5f7"/>
-  <rect x="24" y="24" width="912" height="492" fill="#ffffff" stroke="#d0d7e0" stroke-width="1"/>
-  <text x="56" y="68" fill="#3d6570" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="1.4">AARP RESEARCH, 2026</text>
-  <text x="56" y="118" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="28" font-weight="600">NORC CHEP fact sheets</text>
-  <rect x="56" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="92" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="128" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="164" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="200" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="236" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="272" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="308" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="344" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="380" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="416" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="452" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="488" y="160" width="28" height="28" fill="#1b365d"/>
-  <rect x="56" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="92" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="128" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="164" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="200" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="236" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="272" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="308" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="344" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="380" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="416" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="452" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="488" y="196" width="28" height="28" fill="#1b365d"/>
-  <rect x="56" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="92" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="128" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="164" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="200" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="236" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="272" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="308" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="344" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="380" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="416" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="452" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="488" y="232" width="28" height="28" fill="#1b365d"/>
-  <rect x="56" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="92" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="128" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="164" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="200" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="236" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="272" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="308" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="344" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="380" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="416" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="452" y="268" width="28" height="28" fill="#1b365d"/>
-  <rect x="488" y="268" width="28" height="28" fill="#1b365d"/>
-  <text x="560" y="250" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="72" font-weight="600">52</text>
-  <text x="560" y="292" fill="#12171e" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="20">adults 50+ fact sheets</text>
-  <text x="560" y="328" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="16">NORC CHEP data</text>
-  <text x="56" y="456" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15">50 states, Washington, DC, and Puerto Rico (52 total)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="NORC CHEP adults 50 plus fact sheets">
+  <rect width="960" height="540" fill="#ffffff"/>
+  <g transform="translate(480 270)">
+    <circle cx="0" cy="0" r="132" fill="#e7ecf1"/>
+    <rect x="-28" y="-78" width="92" height="124" rx="8" fill="#d9e1ea"/>
+    <rect x="-48" y="-62" width="92" height="124" rx="8" fill="#3d6570"/>
+    <rect x="-68" y="-46" width="92" height="124" rx="8" fill="#1b365d"/>
+    <rect x="-54" y="-28" width="64" height="8" rx="2" fill="#ffffff"/>
+    <rect x="-54" y="-10" width="52" height="8" rx="2" fill="#d9e1ea"/>
+    <rect x="-54" y="8" width="58" height="8" rx="2" fill="#d9e1ea"/>
+    <rect x="-54" y="26" width="40" height="8" rx="2" fill="#d9e1ea"/>
+    <circle cx="58" cy="52" r="28" fill="#3d6570"/>
+    <path d="M58 38c-8 0-14 6-14 14 0 12 14 24 14 24s14-12 14-24c0-8-6-14-14-14z" fill="#ffffff"/>
+    <circle cx="58" cy="52" r="5" fill="#3d6570"/>
+  </g>
 </svg>

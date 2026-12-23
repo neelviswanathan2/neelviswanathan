@@ -1,15 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="95 percent view Social Security as important; 91 percent support congressional action">
-  <rect width="960" height="540" fill="#f3f5f7"/>
-  <rect x="24" y="24" width="912" height="492" fill="#ffffff" stroke="#d0d7e0" stroke-width="1"/>
-  <text x="56" y="68" fill="#3d6570" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="1.4">AARP RESEARCH, 2026</text>
-  <text x="56" y="118" fill="#12171e" font-family="Source Serif 4, Georgia, serif" font-size="28" font-weight="600">Social Security 91st anniversary</text>
-  <text x="56" y="168" fill="#12171e" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="16">View Social Security as important</text>
-  <text x="904" y="168" text-anchor="end" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="20" font-weight="600">95%</text>
-  <rect x="56" y="180" width="848" height="10" fill="#d9e1ea"/>
-  <rect x="56" y="180" width="805.6" height="10" fill="#1b365d"/>
-  <text x="56" y="246" fill="#12171e" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="16">Support congressional action to protect it</text>
-  <text x="904" y="246" text-anchor="end" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="20" font-weight="600">91%</text>
-  <rect x="56" y="258" width="848" height="10" fill="#d9e1ea"/>
-  <rect x="56" y="258" width="771.7" height="10" fill="#1b365d"/>
-  <text x="56" y="492" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="14">Survey of 1,084 adults. Secondary SPSS analysis and two verification passes.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="95 percent view Social Security as important">
+  <rect width="960" height="540" fill="#ffffff"/>
+  <g transform="translate(292 270)">
+    <g transform="scale(0.92)">
+    <circle cx="0" cy="0" r="118" fill="#e7ecf1"/>
+    <path d="M0 -86 L78 -52 v46c0 42-32 72-78 88C-46 66-78 36-78 -6v-46z" fill="#1b365d"/>
+    <path d="M0 -70 L62 -42 v36c0 32-24 56-62 70-38-14-62-38-62-70v-36z" fill="#3d6570"/>
+    <rect x="-28" y="-28" width="56" height="40" rx="4" fill="#ffffff"/>
+    <path d="M-18 -16h36M-18 -6h28M-18 4h20" stroke="#1b365d" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="0" cy="28" r="10" fill="#ffffff"/>
+    <path d="M-16 48c4-10 10-14 16-14s12 4 16 14" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="500" y="268" fill="#1b365d" font-family="Source Serif 4, Georgia, serif" font-size="108" font-weight="600">95%</text>
+  <text x="504" y="328" fill="#4a5562" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="28">Viewed as important</text>
 </svg>
