@@ -54,14 +54,13 @@
   }
 
   function loadResumeViewer() {
-    if (window.matchMedia("(max-width: 640px)").matches) return;
     if (document.querySelector("script[data-pdf-viewer]")) {
       window.dispatchEvent(new Event("resume-open"));
       return;
     }
     var script = document.createElement("script");
     script.type = "module";
-    script.src = "pdf-viewer.js?v=26";
+    script.src = "pdf-viewer.js?v=28";
     script.dataset.pdfViewer = "1";
     document.body.appendChild(script);
   }

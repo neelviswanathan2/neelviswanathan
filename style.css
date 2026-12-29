@@ -1243,10 +1243,6 @@ a.tab[aria-current="page"] {
     gap: 2px;
   }
 
-  .resume-embed {
-    display: none;
-  }
-
   .panel {
     padding: 22px 16px 28px;
   }
