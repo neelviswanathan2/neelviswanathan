@@ -8,6 +8,8 @@
     "tab-about": "about",
     "tab-industry": "industry",
     "tab-academic": "academic",
+    "tab-presentations": "presentations",
+    presentations: "presentations",
     "tab-pollhub": "pollhub",
     "tab-experience": "experience",
     "tab-methods": "methods",
@@ -39,11 +41,29 @@
       panel.classList.toggle("is-active", selected);
       panel.hidden = !selected;
     });
+    if (match && tablist) {
+      var left = match.offsetLeft - (tablist.clientWidth - match.offsetWidth) / 2;
+      tablist.scrollLeft = Math.max(0, left);
+    }
     if (focusTab && match) match.focus();
     if (history.replaceState) {
-      history.replaceState(null, "", id === "resume" ? "#resume" : "#tab-" + id);
+      history.replaceState(null, "", id === "resume" ? "#resume" : id === "presentations" ? "#presentations" : "#tab-" + id);
     }
     window.scrollTo(0, 0);
+    if (id === "resume") loadResumeViewer();
+  }
+
+  function loadResumeViewer() {
+    if (window.matchMedia("(max-width: 640px)").matches) return;
+    if (document.querySelector("script[data-pdf-viewer]")) {
+      window.dispatchEvent(new Event("resume-open"));
+      return;
+    }
+    var script = document.createElement("script");
+    script.type = "module";
+    script.src = "pdf-viewer.js?v=26";
+    script.dataset.pdfViewer = "1";
+    document.body.appendChild(script);
   }
 
   if (tabs.length) {

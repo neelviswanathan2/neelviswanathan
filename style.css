@@ -1,18 +1,18 @@
 :root {
-  --bg: hsl(210, 16%, 14%);
-  --bg-deep: hsl(210, 18%, 11%);
-  --panel: hsl(210, 14%, 16%);
-  --panel-2: hsl(210, 13%, 19%);
-  --line: hsl(210, 10%, 28%);
-  --line-strong: hsl(210, 10%, 36%);
-  --text: hsl(40, 20%, 96%);
-  --muted: hsl(210, 12%, 72%);
-  --muted-2: hsl(210, 10%, 62%);
-  --accent: hsl(42, 78%, 62%);
-  --accent-deep: hsl(38, 70%, 48%);
-  --ink: hsl(210, 20%, 12%);
-  --shadow: 0 18px 40px hsla(210, 30%, 4%, 0.28);
-  --radius: 18px;
+  --bg: #ffffff;
+  --bg-deep: #f5f7f9;
+  --panel: #ffffff;
+  --panel-2: #f5f7f9;
+  --line: #e1e5ea;
+  --line-strong: #c5ced6;
+  --text: #1a1f24;
+  --muted: #3d4852;
+  --muted-2: #3d4852;
+  --accent: #0b4f8a;
+  --accent-deep: #083a66;
+  --ink: #ffffff;
+  --shadow: 0 10px 28px rgba(26, 31, 36, 0.06);
+  --radius: 14px;
   --sidebar-w: 280px;
   --ff: "Poppins", "Segoe UI", sans-serif;
 }
@@ -32,8 +32,8 @@ body {
   min-height: 100vh;
   background: var(--bg);
   color: var(--text);
-  font: 15px/1.65 var(--ff);
-  font-weight: 300;
+  font: 16px/1.6 var(--ff);
+  font-weight: 400;
 }
 
 img {
@@ -69,7 +69,7 @@ button {
 .skip-link {
   position: absolute;
   left: 12px;
-  top: -40px;
+  top: -80px;
   z-index: 40;
   background: var(--accent);
   color: var(--ink);
@@ -220,7 +220,7 @@ button {
   gap: 2px;
   padding: 0 10px;
   border-bottom: 1px solid var(--line);
-  background: hsla(210, 14%, 18%, 0.96);
+  background: rgba(255, 255, 255, 0.96);
   border-radius: var(--radius) var(--radius) 0 0;
   overflow-x: auto;
   scrollbar-width: none;
@@ -235,9 +235,9 @@ button {
 
 .tab {
   flex: 0 0 auto;
-  padding: 18px 12px 16px;
+  padding: 16px 8px 14px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
   white-space: nowrap;
   border-bottom: 2px solid transparent;
@@ -303,8 +303,9 @@ a.tab[aria-current="page"] {
 
 .lead {
   margin: 0 0 16px;
-  font-size: 15px;
-  line-height: 1.7;
+  max-width: 68ch;
+  font-size: 16px;
+  line-height: 1.6;
 }
 
 .value-statement {
@@ -451,19 +452,14 @@ a.tab[aria-current="page"] {
 
 .affiliations img,
 .logo-row img {
-  height: 32px;
-  width: auto;
-  max-width: 148px;
+  width: 120px;
+  height: 40px;
   object-fit: contain;
   object-position: left center;
   background: #fff;
+  border: 1px solid var(--line);
   border-radius: 6px;
   padding: 4px 8px;
-}
-
-.affiliations img {
-  height: 36px;
-  max-width: 168px;
 }
 
 .timeline {
@@ -562,6 +558,34 @@ a.tab[aria-current="page"] {
 
 .method-card p {
   margin: 0;
+}
+
+.skill-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.skill-list li {
+  display: grid;
+  grid-template-columns: 11.5rem minmax(0, 1fr);
+  gap: 8px 12px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.skill-list strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.internal-note {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
 }
 
 .contact-panel p {
@@ -895,6 +919,46 @@ a.tab[aria-current="page"] {
   color: inherit;
 }
 
+.presentation-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.presentation-list li {
+  padding: 18px 18px 16px;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.presentation-list h3 {
+  margin: 0 0 4px;
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.presentation-kicker {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.presentation-list .when {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.presentation-list p {
+  margin: 0 0 6px;
+  max-width: 68ch;
+}
+
 .conference {
   color: var(--muted-2);
   font-size: 13px;
@@ -924,9 +988,108 @@ a.tab[aria-current="page"] {
   font-weight: 500;
 }
 
+.sample-table td a + a {
+  margin-left: 8px;
+}
+
 .sample-note {
   color: var(--muted-2);
   font-size: 13px;
+}
+
+.detail-page p,
+.detail-page li {
+  max-width: 68ch;
+}
+
+.page-summary {
+  margin: 0 0 22px;
+  padding: 14px 16px;
+  background: var(--panel-2);
+  border-left: 3px solid var(--accent);
+  color: var(--text);
+  max-width: 68ch;
+}
+
+.data-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100%;
+  padding: 22px 18px;
+  background: #f5f7f9;
+}
+
+.data-tile strong {
+  display: block;
+  color: var(--accent);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.data-tile span {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.card {
+  height: 100%;
+}
+
+.card-grid,
+.highlights {
+  align-items: stretch;
+}
+
+.mobile-contact {
+  display: none;
+}
+
+.pdf-placeholder {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+}
+
+.deck-thumb {
+  width: 72px;
+  height: 96px;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.resume-preview {
+  display: block;
+  width: min(100%, 720px);
+  margin: 12px 0 16px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.resume-preview img {
+  width: 100%;
+  height: auto;
+}
+
+.tabbar-wrap {
+  position: relative;
+}
+
+.tabbar-wrap::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 36px;
+  height: 100%;
+  pointer-events: none;
+  background: linear-gradient(to right, rgba(255,255,255,0), #ffffff);
 }
 
 @media (max-width: 1099px) {
@@ -961,6 +1124,7 @@ a.tab[aria-current="page"] {
     display: flex;
     align-items: center;
     gap: 14px;
+    padding-right: 118px;
   }
 
   .avatar {
@@ -992,6 +1156,19 @@ a.tab[aria-current="page"] {
   .sidebar-more {
     display: none;
     margin-top: 16px;
+  }
+
+  .mobile-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    margin-top: 12px;
+  }
+
+  .mobile-contact a {
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 500;
   }
 
   .sidebar.is-open .sidebar-more {
@@ -1026,13 +1203,22 @@ a.tab[aria-current="page"] {
   }
 
   .tab {
-    padding-left: 8px;
-    padding-right: 8px;
-    font-size: 12px;
+    padding-left: 7px;
+    padding-right: 7px;
+    font-size: 14px;
   }
 }
 
 @media (max-width: 640px) {
+  .skill-list li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .resume-embed {
+    display: none;
+  }
+
   .panel {
     padding: 22px 16px 28px;
   }
