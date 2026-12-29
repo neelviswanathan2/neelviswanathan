@@ -80,6 +80,14 @@ if ("IntersectionObserver" in window) {
 
 window.addEventListener("scroll", maybeRenderVisible, { passive: true });
 window.addEventListener("load", maybeRenderVisible);
+window.addEventListener("hashchange", function () {
+  setTimeout(maybeRenderVisible, 60);
+});
+document.addEventListener("click", function (event) {
+  if (event.target.closest("[role='tab'], a.tab, a[href='#resume'], a[href='index.html#resume']")) {
+    setTimeout(maybeRenderVisible, 60);
+  }
+});
 
 var resizeTimer = null;
 window.addEventListener("resize", function () {

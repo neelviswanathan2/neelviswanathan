@@ -882,6 +882,35 @@ a.tab[aria-current="page"] {
   font-size: 13px;
 }
 
+.table-wrap {
+  overflow-x: auto;
+  margin: 12px 0 18px;
+}
+
+.sample-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.sample-table th,
+.sample-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.sample-table th {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.sample-note {
+  color: var(--muted-2);
+  font-size: 13px;
+}
+
 @media (max-width: 1099px) {
   .page {
     grid-template-columns: 1fr;
@@ -979,9 +1008,9 @@ a.tab[aria-current="page"] {
   }
 
   .tab {
-    padding-left: 11px;
-    padding-right: 11px;
-    font-size: 12.5px;
+    padding-left: 8px;
+    padding-right: 8px;
+    font-size: 12px;
   }
 }
 
@@ -1030,13 +1059,13 @@ a.tab[aria-current="page"] {
   .site-foot,
   .skip-link,
   .cta-row,
-  .panel:not(#experience) {
+  .panel:not(#resume) {
     display: none !important;
   }
 
   .page,
   .main-panel,
-  #experience {
+  #resume {
     display: block !important;
     width: 100%;
     margin: 0;
