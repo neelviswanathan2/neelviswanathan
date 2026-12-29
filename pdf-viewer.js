@@ -46,7 +46,22 @@ async function renderViewer(viewer) {
     viewer.dataset.ready = "1";
     viewer.dataset.pages = String(pdf.numPages);
   } catch (err) {
-    setStatus(viewer, "The report could not be displayed here. Use Download or Open in new tab.");
+    var fallback = viewer.getAttribute("data-fallback");
+    if (fallback && scroll) {
+      scroll.innerHTML = "";
+      var link = document.createElement("a");
+      link.href = url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      var image = document.createElement("img");
+      image.className = "pdf-placeholder";
+      image.src = fallback;
+      image.alt = "First page of the resume";
+      link.appendChild(image);
+      scroll.appendChild(link);
+    } else {
+      setStatus(viewer, "The report could not be displayed here. Use Download or Open in new tab.");
+    }
     viewer.dataset.loading = "0";
     return;
   }
