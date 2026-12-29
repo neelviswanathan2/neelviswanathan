@@ -11,8 +11,9 @@
     "tab-pollhub": "pollhub",
     "tab-experience": "experience",
     "tab-methods": "methods",
+    "tab-resume": "resume",
     "tab-contact": "contact",
-    resume: "experience"
+    resume: "resume"
   };
 
   function panelIdFromHash() {
@@ -40,7 +41,7 @@
     });
     if (focusTab && match) match.focus();
     if (history.replaceState) {
-      history.replaceState(null, "", "#tab-" + id);
+      history.replaceState(null, "", id === "resume" ? "#resume" : "#tab-" + id);
     }
     window.scrollTo(0, 0);
   }
