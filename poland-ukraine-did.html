@@ -18,8 +18,9 @@
 <title>Post-Socialist Economic Reform and Investment | Neel Viswanathan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
-<link href="style.css?v=24" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link rel="icon" href="assets/favicon.png" type="image/png"/>
+<link href="style.css?v=27" rel="stylesheet"/>
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
@@ -28,13 +29,14 @@
     <button class="sidebar-toggle" type="button" aria-expanded="false">Show contacts</button>
     <div class="sidebar-top">
       <figure class="avatar">
-        <img src="assets/neel-headshot.png" alt="Neel Viswanathan" width="148" height="148"/>
+        <img src="assets/neel-headshot.webp" alt="Neel Viswanathan" width="148" height="148"/>
       </figure>
       <div>
         <p class="sidebar-name">Neel Viswanathan</p>
         <p class="role-pill">Survey Researcher</p>
       </div>
     </div>
+    <div class="mobile-contact"><a href="mailto:neelviswanathan2@gmail.com">Email</a><a href="index.html#resume">Resume</a></div>
     <div class="sidebar-more">
       <hr class="sidebar-rule"/>
       <ul class="contact-list">
@@ -55,25 +57,20 @@
           <span>AARP Research</span>
         </li>
       </ul>
-      <div class="sidebar-social">
-        <a href="index.html#resume">Resume</a>
-        <a href="mailto:neelviswanathan2@gmail.com">Email</a>
-        <a href="https://www.linkedin.com/in/neelviswanathan/" rel="noopener" target="_blank">LinkedIn</a>
-        <a href="https://github.com/neelviswanathan2" rel="noopener" target="_blank">GitHub</a>
-      </div>
     </div>
   </aside>
   <div class="main-panel" id="content">
-    <nav class="tabbar" aria-label="Portfolio sections">
+    <div class="tabbar-wrap"><nav class="tabbar" aria-label="Portfolio sections">
       <a class="tab" href="index.html#tab-about">About</a>
       <a class="tab" href="index.html#tab-industry">Industry Research</a>
       <a class="tab" href="index.html#tab-academic" aria-current="page">Academic Research</a>
+      <a class="tab" href="index.html#presentations">Presentations</a>
       <a class="tab" href="index.html#tab-pollhub">Poll Hub</a>
       <a class="tab" href="index.html#tab-experience">Experience</a>
       <a class="tab" href="index.html#tab-methods">Methods</a>
       <a class="tab" href="index.html#resume">Resume</a>
       <a class="tab" href="index.html#tab-contact">Contact</a>
-    </nav>
+    </nav></div>
     <article class="panel is-active detail-page">
 <nav class="crumbs" aria-label="Breadcrumb">
   <a href="index.html#tab-about">About</a>
@@ -87,6 +84,7 @@
 <h1>Post-Socialist Economic Reform and Investment</h1>
 <p class="meta">Neel Viswanathan and Libby Brasel</p>
 <p class="meta"><strong>Completed econometric analysis</strong></p>
+<p class="page-summary">Coauthored Difference-in-Differences study. The estimated treatment coefficient is 1.524, significant at the 0.01 level.</p>
 
 <h2>Purpose / Motivation</h2>
 <p>After the collapse of communist rule, Eastern European economies followed different reform paths. Poland is widely treated as a rapid reform case; Ukraine pursued a more gradual and inconsistent path. The paper asks whether those divergent strategies are associated with different investment outcomes, measured as gross fixed capital formation.</p>
@@ -95,8 +93,7 @@
 <p>Coauthored completed econometric analysis. Country- and year-fixed-effects Difference-in-Differences model in R using 32 annual observations for Poland and Ukraine (1991 to 2006). World Bank panel data and a log-transformed investment measure. Treatment and post-period indicators, residual and heteroskedasticity diagnostics, and heteroskedasticity-consistent standard errors.</p>
 
 <h2>Findings</h2>
-<p>The analysis finds a positive differential association for Poland. Differences in pre-treatment trends, country-specific shocks, and the two-country design limit causal claims. Deliverables: the typeset paper and the accompanying presentation.</p>
-<p>The result is relevant to debates about post-socialist reform and investment, but the design does not support a causal claim that one reform path produced the investment difference.</p>
+<p>The Difference-in-Differences coefficient is 1.524, significant at the 0.01 level. The paper interprets the log estimate as about a 359% relative difference in gross fixed capital formation. Adjusted R squared is 0.818. The paper notes that the parallel trends assumption was not perfectly met.</p>
 
 <h2>My Role / Contribution</h2>
 <p>Coauthored the completed econometric analysis with Libby Brasel, including the Difference-in-Differences model, diagnostics, and the typeset paper and presentation.</p>
@@ -115,7 +112,7 @@
     <a class="btn btn-secondary" href="reports/poland-ukraine-did.pdf" target="_blank" rel="noopener noreferrer">Open in new tab</a>
   </p>
   <div class="pdf-scroll" tabindex="0" aria-label="Post-Socialist Economic Reform and Investment paper">
-    <p class="pdf-status">Loading report</p>
+    <img class="pdf-placeholder" src="assets/previews/poland-ukraine-did.webp" alt="First page of the report" width="720" height="930" loading="lazy"/>
     <noscript><iframe class="report-embed" src="reports/poland-ukraine-did.pdf" title="Post-Socialist Economic Reform and Investment paper"></iframe></noscript>
   </div>
 </div>
@@ -126,7 +123,7 @@
     <a class="btn btn-secondary" href="reports/poland-ukraine-presentation.pdf" target="_blank" rel="noopener noreferrer">Open in new tab</a>
   </p>
   <div class="pdf-scroll" tabindex="0" aria-label="Post-Socialist Economic Reform and Investment presentation">
-    <p class="pdf-status">Loading report</p>
+    <img class="pdf-placeholder" src="assets/previews/poland-ukraine-presentation.webp" alt="First page of the report" width="720" height="930" loading="lazy"/>
     <noscript><iframe class="report-embed" src="reports/poland-ukraine-presentation.pdf" title="Post-Socialist Economic Reform and Investment presentation"></iframe></noscript>
   </div>
 </div>
@@ -137,19 +134,14 @@
 <li><a href="ny-state-credit-analysis.html">NY State General Obligation Credit Analysis</a></li>
 </ul>
 
-<nav class="pager" aria-label="Project navigation">
-<a href="universal-design.html">Previous: Universal design</a>
-<a href="galapagos-evaluation.html">Next: Can Conservation Finance Deliver Environmental Gains?</a>
-</nav>
-<p class="meta detail-foot">Coauthored with Libby Brasel. Independent econometrics project. Not a peer-reviewed publication.</p>
     </article>
   </div>
 </div>
 <footer class="site-foot">
   <span>Personal research portfolio. Neel Viswanathan</span>
-  <span>Not an official AARP or Marist Poll website.</span>
+  
 </footer>
-<script src="site.js?v=24"></script>
-<script type="module" src="pdf-viewer.js?v=24"></script>
+<script src="site.js?v=27"></script>
+<script type="module" src="pdf-viewer.js?v=26"></script>
 </body>
 </html>
