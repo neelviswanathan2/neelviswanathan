@@ -877,6 +877,24 @@ a.tab[aria-current="page"] {
   margin-top: 16px;
 }
 
+.listen-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 8px;
+}
+
+.episode-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 12px 0 0;
+}
+
+.episode h3 a {
+  color: inherit;
+}
+
 .conference {
   color: var(--muted-2);
   font-size: 13px;
