@@ -367,7 +367,7 @@ a.tab[aria-current="page"] {
 .card-media {
   background: #f4f6f8;
   border-bottom: 1px solid var(--line);
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 10;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -384,6 +384,25 @@ a.tab[aria-current="page"] {
 .card-media.cover img {
   object-fit: cover;
   object-position: center top;
+}
+
+.card-media.icon-media {
+  color: var(--accent);
+  background: #f5f7f9;
+}
+
+.card-media.icon-media svg {
+  width: 120px;
+  height: 120px;
+}
+
+.card .card-caption {
+  margin: 0;
+  padding: 0;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.45;
 }
 
 .card-body {
@@ -438,8 +457,8 @@ a.tab[aria-current="page"] {
 .highlights .card-media {
   border-bottom: 0;
   border-right: 1px solid var(--line);
-  aspect-ratio: auto;
-  min-height: 180px;
+  aspect-ratio: 16 / 10;
+  min-height: 0;
 }
 
 .affiliations {
@@ -1039,30 +1058,6 @@ a.tab[aria-current="page"] {
   max-width: 68ch;
 }
 
-.data-tile {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  min-height: 100%;
-  padding: 22px 18px;
-  background: #f5f7f9;
-}
-
-.data-tile strong {
-  display: block;
-  color: var(--accent);
-  font-size: 36px;
-  font-weight: 600;
-  line-height: 1.1;
-}
-
-.data-tile span {
-  display: block;
-  margin-top: 8px;
-  color: var(--muted);
-  font-size: 14px;
-}
-
 .card {
   height: 100%;
 }
@@ -1216,7 +1211,7 @@ a.tab[aria-current="page"] {
   .highlights .card-media {
     border-right: 0;
     border-bottom: 1px solid var(--line);
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 16 / 10;
     min-height: 0;
   }
 }
